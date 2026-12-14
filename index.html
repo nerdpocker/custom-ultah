@@ -743,7 +743,7 @@ button:focus-visible{outline:2px solid #a64b79;outline-offset:3px}
 </div>
         <h2 id="stageGiftTitle" class="stage-head" hidden></h2>
         <div id="stageGiftNote" class="stage-note"></div>
-        <p class="stage-continue">Pilih hadiah lainnya di bawah ♡</p>
+        <p class="stage-continue">Pilih hadiah lainnya di bawah</p>
       </section>
       <div class="music-box">
         <svg class="box-art" viewBox="0 0 440 235" aria-hidden="true">
@@ -851,7 +851,7 @@ const gifts = [
     title: 'A balloon just for you ♡',
     art: '🎈',
     type: 'balloon',
-    message: 'Pencet balonnya yaa, nanti ada kata-kata manis buat kamu ✨',
+    message: 'Pencet balonnya yaa',
     balloonMessage: 'HAPPY BIRTHDAY, CECE!\n\nuntuk anak bontot mama yang hari ini ulang tahun, selamat ulang tahun, adekk. semoga di umur yang baru ini, ada banyak cerita seru, tawa, dan kebahagiaan yang datang menghampiri adekk. have the sweetest birthday, adekk!'
   },
   {
@@ -1004,7 +1004,7 @@ function revealCake() {
   gesture = null;
   cake.classList.add('show');
   cake.setAttribute('aria-hidden', 'false');
-  $('instruction').textContent = 'Happy birthday! Make a wish, lalu tap api lilinnya ♡';
+  $('instruction').textContent = 'Make a wish, lalu tap api lilinnya';
   $('windControls').hidden = true;
   $('afterControls').hidden = false;
   $('giftCount').textContent = 'Satu lilin, satu harapan yang indah.';
@@ -1020,7 +1020,7 @@ flame.addEventListener('click', () => {
   changeStep('gifts');
   slots.classList.add('ready');
   buttons.forEach(b => b.disabled = false);
-  $('instruction').textContent = 'Tap kotak hadiah pink-nya satu-satu ya, adekk ♡';
+  $('instruction').textContent = 'Tap kotak hadiahnya satu-satu ya, adekk';
   updateGiftCount();
   confetti(34); chime(88);
 });
@@ -1143,7 +1143,7 @@ specialObject.addEventListener('click', () => {
   const i = current, balloon = i === 0;
   specialObject.disabled = true;
   specialObject.classList.add(balloon ? 'bursting' : 'unsealed');
-  $('specialHint').textContent = balloon ? 'Pop! ♡' : 'A letter for you ♡';
+  $('specialHint').textContent = balloon ? 'Pop!' : 'A letter for you ♡';
   chime(balloon ? 91 : 84);
   if (balloon) {
     for(let k=0;k<14;k++) {
@@ -1193,7 +1193,7 @@ $('restart').addEventListener('click', () => {
   buttons.forEach((b, i) => { b.disabled = true; b.classList.remove('opened'); b.setAttribute('aria-label', `Buka hadiah ${i + 1}`); });
   $('windControls').hidden = false; $('afterControls').hidden = true; $('restart').hidden = true;
   clearTimeout(specialTimer); specialMessage.hidden = true;
-  $('instruction').textContent = 'Putar kuncinya, ada kejutan kecil untukmu ♡';
+  $('instruction').textContent = 'Putar kuncinya, ada kejutan kecil disana';
   key.focus({ preventScroll: true });
 });
 
